@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Segurança do Linux — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"/>
+      <stop offset="0.6" stop-color="#0c2d4d"/>
+      <stop offset="1" stop-color="#0e4d64"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- escudo de auditoria -->
+  <g>
+    <path d="M985 38 L1085 72 V150 C1085 222 1042 262 985 288 C928 262 885 222 885 150 V72 Z" fill="#0a1f33" stroke="#38bdf8" stroke-width="4"/>
+    <path d="M940 158 L972 192 L1035 118" fill="none" stroke="#4ade80" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="985" y="248" font-family="Consolas, Menlo, monospace" font-size="17" fill="#7dd3fc" text-anchor="middle">somente leitura</text>
+  </g>
+  <text x="70" y="112" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Segurança do Linux</text>
+  <text x="72" y="162" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#bae6fd">Auditoria de hardening somente leitura, com score</text>
+  <text x="72" y="200" font-family="Consolas, Menlo, monospace" font-size="20" fill="#7dd3fc">python3 src/main.py --simular</text>
+  <g>
+    <rect x="72" y="228" width="215" height="40" rx="20" fill="#0284c7"/>
+    <circle cx="98" cy="248" r="7" fill="#ffffff"/>
+    <text x="114" y="255" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="255" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#bae6fd">9 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#334155" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">🐧</text></g>
+</svg>
